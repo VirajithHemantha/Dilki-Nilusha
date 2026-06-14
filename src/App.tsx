@@ -205,7 +205,7 @@ function CountdownTimer() {
   );
 }
 
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwPF232Meqv4P56WQku65d5dlJgzU5wz799BJkanXfcSqkjbgd7N54Xrs19Ux619qS9/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyhV30MEIGZKLX1oLzcRGLwkfmIWFu2wdH_l2YrB4VE5ulxD3CoAQPhCalXWy7PhEu-/exec";
 
 export default function WeddingInvitation() {
   const [isOpened, setIsOpened] = useState(false);
@@ -768,7 +768,7 @@ export default function WeddingInvitation() {
             {/* Photo Gallery Section */}
             <section className="cv-auto py-24 md:py-36 bg-[#FFFFFF] relative overflow-hidden flex flex-col items-center">
               <div className="absolute inset-0 opacity-5 paper-grain pointer-events-none" />
-              
+
               <div className="container mx-auto px-4 max-w-5xl relative z-10 w-full">
                 <motion.div
                   initial={{ opacity: 0, y: 30 }}
@@ -787,42 +787,42 @@ export default function WeddingInvitation() {
 
                 <div className="columns-2 md:columns-3 gap-4 md:gap-6 w-full">
                   {/* Image 1 */}
-                  <motion.div 
+                  <motion.div
                     initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
                     className="break-inside-avoid rounded-2xl overflow-hidden shadow-lg border border-theme-100 relative group mb-4 md:mb-6"
                   >
                     <img src="/images/1.jpg" alt="Memory 1" className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
                   </motion.div>
                   {/* Image 2 */}
-                  <motion.div 
+                  <motion.div
                     initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}
                     className="break-inside-avoid rounded-2xl overflow-hidden shadow-md border border-theme-100 relative group mb-4 md:mb-6"
                   >
                     <img src="/images/2.jpg" alt="Memory 2" className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
                   </motion.div>
                   {/* Image 3 */}
-                  <motion.div 
+                  <motion.div
                     initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}
                     className="break-inside-avoid rounded-2xl overflow-hidden shadow-md border border-theme-100 relative group mb-4 md:mb-6"
                   >
                     <img src="/images/3.jpg" alt="Memory 3" className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
                   </motion.div>
                   {/* Image 4 */}
-                  <motion.div 
+                  <motion.div
                     initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}
                     className="break-inside-avoid rounded-2xl overflow-hidden shadow-md border border-theme-100 relative group mb-4 md:mb-6"
                   >
                     <img src="/images/4.jpg" alt="Memory 4" className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
                   </motion.div>
                   {/* Image 5 */}
-                  <motion.div 
+                  <motion.div
                     initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.4 }}
                     className="break-inside-avoid rounded-2xl overflow-hidden shadow-md border border-theme-100 relative group mb-4 md:mb-6"
                   >
                     <img src="/images/5.jpg" alt="Memory 5" className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
                   </motion.div>
                   {/* Image 6 */}
-                  <motion.div 
+                  <motion.div
                     initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.5 }}
                     className="break-inside-avoid rounded-2xl overflow-hidden shadow-md border border-theme-100 relative group mb-4 md:mb-6"
                   >
@@ -941,7 +941,7 @@ export default function WeddingInvitation() {
                     <div className="h-px w-16 md:w-24 bg-gradient-to-l from-transparent to-theme-300" />
                   </div>
                   <p className="text-stone-300 text-sm md:text-base max-w-md mx-auto leading-relaxed mb-16 tracking-wide font-light">
-                    We would be absolutely thrilled to celebrate with you. Kindly respond by the end of March.
+                    We would be absolutely thrilled to celebrate with you. Kindly respond by the end of July.
                   </p>
 
                   {/* Premium RSVP Form */}
